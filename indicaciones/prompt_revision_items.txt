@@ -1,0 +1,20 @@
+Evalúa el siguiente ítem con una rúbrica y responde solo JSON.
+
+Definición del constructo:
+{construct_definition}
+
+Faceta:
+{facet}
+
+Ítem:
+{item_text}
+
+Campos requeridos:
+- item_id
+- claridad (1 a 5)
+- alineacion_constructo (1 a 5)
+- doble_enunciado (true/false)
+- lenguaje_potencialmente_sesgado (true/false)
+- deseabilidad_social_probable (1 a 5)
+- requiere_revision_humana (true/false)
+- comentario

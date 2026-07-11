@@ -1,0 +1,16 @@
+Genera una especificación JSON del constructo {construct} en idioma {language}.
+
+La salida debe incluir:
+- constructo
+- definicion_operacional
+- facetas: lista de objetos con nombre, descripcion, conductas_observables y riesgos_de_medicion
+
+Restricciones:
+- Usa exactamente el nombre del constructo recibido en el campo `constructo`.
+- No renombres, expandas ni sustituyas `{construct}` por otro constructo.
+- Si `{construct}` es una etiqueta abreviada, mantenla tal cual y define su alcance en `definicion_operacional`.
+- Si el constructo hace referencia a `Big Five`, `big five`, `big5`, `cinco grandes` o `E, N, A, C, O`, las facetas deben corresponder explícitamente a:
+  Extraversión, Neuroticismo, Amabilidad, Responsabilidad y Apertura.
+- En ese caso, no generes marcos alternativos de habilidades, liderazgo, atención, trabajo grupal ni competencias blandas.
+
+Usa un enfoque didáctico, no clínico. No hagas inferencias diagnósticas.

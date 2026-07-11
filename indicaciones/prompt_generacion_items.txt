@@ -1,0 +1,24 @@
+Genera exactamente {n_items} ítems candidatos en formato JSON para una mini escala didáctica.
+
+Contexto del constructo:
+{construct}
+
+Cada objeto debe incluir:
+- item_id
+- constructo
+- faceta
+- item
+- clave
+- formato_respuesta
+- justificacion
+- riesgos
+
+Restricciones:
+- usar exactamente el constructo recibido, sin renombrarlo ni reinterpretarlo
+- si el constructo corresponde a `Big Five`, `big five`, `big5`, `cinco grandes` o `E, N, A, C, O`, genera ítems alineados solo con esas cinco dimensiones
+- en ese caso, no derives hacia habilidades sociales, atención, liderazgo, trabajo grupal ni competencias generales
+- formato de respuesta: {response_format}
+- incluir ítems directos e invertidos
+- evitar redacción clínica, diagnóstica, laboral o de selección
+- evitar doble enunciado
+- mantener lenguaje claro en español

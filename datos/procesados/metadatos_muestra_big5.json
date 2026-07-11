@@ -1,0 +1,41 @@
+{
+  "fuente": "openpsychometrics_cache_csv",
+  "descarga": {
+    "estado": "omitida_por_cache_csv",
+    "ruta": "C:\\JuanDa\\Capitulo de libro\\datos\\externos\\base_big5.csv"
+  },
+  "ruta_seccion_extraversion": "C:\\JuanDa\\Capitulo de libro\\datos\\externos\\base_big5_extraversion.csv",
+  "items_analizados": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10"
+  ],
+  "factor_groups": {
+    "E": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10"
+    ]
+  },
+  "reverse_items": [
+    "E2",
+    "E4",
+    "E6",
+    "E8",
+    "E10"
+  ]
+}

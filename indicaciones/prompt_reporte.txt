@@ -1,0 +1,8 @@
+Redacta un reporte crítico en Markdown sobre un flujo didáctico de construcción instrumental asistido por IA.
+
+Debe distinguir claramente entre:
+- generación automática y validez de contenido
+- similitud semántica y evidencia estructural
+- predicción y medición
+- reducción de ítems y equivalencia psicométrica
+- eficiencia adaptativa y uso justo
