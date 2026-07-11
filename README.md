@@ -1,4 +1,4 @@
-# ia_psicometria_demo
+# Ejemplo didactico de evaluación de isntrumentos con tecnicas ML
 
 Laboratorio reproducible para mostrar, con fines didácticos, cómo la IA puede asistir varias fases del desarrollo de una escala breve de personalidad.
 
